@@ -10,7 +10,7 @@ MechSuit VR has been hard at work on its inverse kinematics system for the past 
 
 <b>Your team members. Who’s working with you? Include any assigned roles/groups.</b>
 
-Our current team members include Yue Wu, Glenn Raskovich, myself working on programming. Don Yee as well as myself have also been working on the 3D modeling as well as gameplay-specific elements relating to game environments.
+Our current team members include Yue Wu, Glenn Raskovich, Nicholas Nielsen working on programming. Don Yee and Nicholas Nielsen have also been working on the 3D modeling as well as gameplay-specific elements relating to game environments.
 
 
 <b>Your project level (Beginner, intermediate, advanced) and your hourly commitment level.</b>
