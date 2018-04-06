@@ -8,9 +8,7 @@ To begin, MechSuit VR is an open-air coliseum, 1v1 fighting game that puts you i
 
 <b>Where did the idea for this project come from?</b>
 
-[![One of the most prominent would have to be the anime "Infinite Stratos" and the fluid movement that the mechanical suits in it possess.](https://img.youtube.com/vi/ITHQca2MD5k/0.jpg)](https://www.youtube.com/watch?v=ITHQca2MD5k)
-
-[![Another slightly less prominent example would be an anime called "Accel World" which found to have some interesting animation styles as well.](https://img.youtube.com/vi/hcVzjajuRLg/0.jpg)](https://www.youtube.com/watch?v=hcVzjajuRLg)
+[![One of the most prominent would have to be the anime "Infinite Stratos" and the fluid movement that the mechanical suits in it possess.](https://img.youtube.com/vi/ITHQca2MD5k/0.jpg)](https://www.youtube.com/watch?v=ITHQca2MD5k)[![Another slightly less prominent example would be an anime called "Accel World" which found to have some interesting animation styles as well.](https://img.youtube.com/vi/hcVzjajuRLg/0.jpg)](https://www.youtube.com/watch?v=hcVzjajuRLg)
 
 
 <b>Where do you see this project going in the long-term? What do you hope for its future?</b>
